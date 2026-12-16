@@ -1,1 +1,1 @@
-{"previous_day_cameras": {"vbat_low": [], "no_vbat": ["wtg39001cami", "wte19002cami", "wte19001cami", "wtd26009cami", "wtd26006cami", "wtd26004cami", "wtd26002cami"], "low_number_of_images": ["wtd26004cami"], "sd_card_full": []}}
+{"previous_day_cameras": {"vbat_low": ["wtg39001cami", "wtd26006cami"], "no_vbat": [], "low_number_of_images": ["wtd26004cami"], "sd_card_full": ["wtg39001cami"]}}
